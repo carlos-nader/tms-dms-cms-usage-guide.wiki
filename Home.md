@@ -86,16 +86,17 @@ This wiki contains:
 | **[guide.tex](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/guide.tex)** | Main guide source (LaTeX) |
 | **[WIP Folder](https://github.com/carlos-nader/tms-dms-cms-usage-guide/tree/main/wip)** | Work-in-progress files |
 | **[Integrated Files](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/INTEGRATED-FILES.md)** | Files Overview |
+| **[Falcon BMS Forum Link](https://forum.falcon-bms.com/topic/32541/in-development-tms-dms-cms-usage-guide-public-project?_=1769380990630)** | Community Discussion |
 
 ---
 
 ## ❓ Need Help?
 
-- **"How do I create a WIP file?"** → [WIP File Naming Convention](WIP-File-Naming)
-- **"What's the naming format?"** → [WIP File Naming Convention](WIP-File-Naming) (Section 1)
-- **"How do versions work?"** → [Version System](Version-System)
-- **"What's the current status?"** → [Project Tracking](Project-Tracking)
-- **"I'm working with AI, what do I need to know?"** → [AI Context Guide](AI-Context)
+- **"How do I create a WIP file?"** → [WIP File Naming Convention](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/wip-naming-v1.4.md)
+- **"What's the naming format?"** → [WIP File Naming Convention](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/wip-naming-v1.4.md#1-global-naming-rules) (Section 1)
+- **"How do versions work?"** → [Version System](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/version-system-v4.2.1.md)
+- **"What's the current status?"** → [Project Tracking](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/project-tracking-v5.0.0.md) and [Integrated Files](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/INTEGRATED-FILES.md)
+- **"I'm working with AI, what do I need to know?"** → [AI Context Guide](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/briefing-v0.2.0.1.md)
 
 ---
 
