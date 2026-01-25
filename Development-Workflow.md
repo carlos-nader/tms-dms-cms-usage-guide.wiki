@@ -392,7 +392,7 @@ DEPLOYMENT
 
 *Last updated: January 19, 2026*
 
-# CHARTS
+## CHARTS
 
 ![WIP Creation Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/WIP-creation-workflow.png)
 
