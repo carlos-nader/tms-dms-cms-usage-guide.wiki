@@ -21,30 +21,21 @@ This wiki serves as the central hub for all project governance, development stan
 
 ### 🤝 Working with AI
 - **[AI Context Guide](AI-Context)** — How to brief the AI and communicate project needs
-- **[Prompt Templates](Prompt-Templates)** — Ready-to-use prompts for common tasks
 
 ---
 
 ## 🚀 Quick Start
 
-### For New Contributors or AI Assistants:
+### For New Contributors:
 
-1. **Understand the project:**
-   - Read [Project Brief](Project-Brief) (5 min)
-   - Skim [Project Tracking](Project-Tracking) current status section (3 min)
-
+1. **Understand the project**
+   
 2. **Learn the standards:**
-   - Study [WIP File Naming Convention](WIP-File-Naming) (5 min)
-   - Review [Development Workflow](Development-Workflow) (10 min)
-
+   
 3. **Get context:**
-   - Review [Source Materials](Source-Materials) for references
-
+   
 4. **Start working:**
-   - Use templates from [Preamble Architecture](Preamble-Architecture)
-   - Follow naming rules and status lifecycle
-   - Follow [this](AI-Context) if working with AI
-
+   
 ---
 
 ## 💡 Key Principles
@@ -54,19 +45,6 @@ This wiki serves as the central hub for all project governance, development stan
 - **Version-transparent:** Every change tracked and justified
 - **AI-friendly:** Clear context and standards for AI collaboration
 - **Quality-assured:** Technical validation before integration
-
----
-
-## 📝 Wiki Pages
-
-This wiki contains:
-- **How-to guides** for contributors
-- **Reference documentation** for terminology and standards
-- **Architecture documentation** for technical decisions
-- **Process documentation** for workflows
-- **Status tracking** for project progress
-
-*Browse the pages in the sidebar or use Quick Navigation above.*
 
 ---
 
