@@ -18,7 +18,6 @@ This wiki serves as the central hub for all project governance, development stan
 ### 📚 Reference Materials
 - **[Training Mission Abbreviations](Training-Missions)** — BMS 4.38.1 training mission codes
 - **[Source Materials](Source-Materials)** — Official references (Dash-34, training manuals, etc.)
-- **[Technical Glossary](Technical-Glossary)** — Key Falcon BMS terminology and HOTAS controls
 
 ### 🤝 Working with AI
 - **[AI Context Guide](AI-Context)** — How to brief the AI and communicate project needs
@@ -39,13 +38,12 @@ This wiki serves as the central hub for all project governance, development stan
    - Review [Development Workflow](Development-Workflow) (10 min)
 
 3. **Get context:**
-   - Check [Technical Glossary](Technical-Glossary) for terminology
    - Review [Source Materials](Source-Materials) for references
 
 4. **Start working:**
    - Use templates from [Preamble Architecture](Preamble-Architecture)
    - Follow naming rules and status lifecycle
-   - Use prompts from [Prompt Templates](Prompt-Templates) if working with AI
+   - Follow [this](AI-Context) if working with AI
 
 ---
 
