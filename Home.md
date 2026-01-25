@@ -10,13 +10,9 @@ This wiki serves as the central hub for all project governance, development stan
 
 ### 📋 Project Core
 - **[Project Brief](Project-Brief)** — Complete scope, goals, and structure
-- **[Project Tracking](Project-Tracking)** — Current status, session logs, and roadmap
 - **[Latest Release Notes](Release-Notes)** — What's new in the current version
 
 ### 🛠️ Development Standards
-- **[WIP File Naming Convention](WIP-File-Naming)** — How to name and organize WIP files
-- **[Version System](Version-System)** — Semantic versioning and release process
-- **[Preamble Architecture](Preamble-Architecture)** — LaTeX template and document structure
 - **[Development Workflow](Development-Workflow)** — Complete workflow for creating and integrating content
 
 ### 📚 Reference Materials
