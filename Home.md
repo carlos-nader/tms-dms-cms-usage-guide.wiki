@@ -2,53 +2,101 @@
 
 **Welcome to the project documentation wiki!**
 
-This is your central hub for all project governance, development standards, and architectural decisions.
+This wiki serves as the central hub for all project governance, development standards, and architectural decisions for the **Falcon BMS HOTAS TMS/DMS/CMS Usage Guide**.
+
+---
 
 ## 📖 Quick Navigation
 
-### Project Documentation
-- **[Project Briefing](Project-Briefing)** — Complete scope and goals
-- **[Project Tracking](Project-Tracking)** — Development status and session logs
-- **[WIP File Naming Convention](WIP-File-Naming)** — File organization standards
-- **[Version System](Version-System)** — Semantic versioning rules
+### 📋 Project Core
+- **[Project Brief](Project-Brief)** — Complete scope, goals, and structure
+- **[Project Tracking](Project-Tracking)** — Current status, session logs, and roadmap
+- **[Latest Release Notes](Release-Notes)** — What's new in the current version
 
-### Development Standards
-- **[Development Workflow](Development-Workflow)** — How the project is organized
-- **[GitHub Setup](GitHub-Setup)** — Repository and GitHub Pages configuration
+### 🛠️ Development Standards
+- **[WIP File Naming Convention](WIP-File-Naming)** — How to name and organize WIP files
+- **[Version System](Version-System)** — Semantic versioning and release process
+- **[Preamble Architecture](Preamble-Architecture)** — LaTeX template and document structure
+- **[Development Workflow](Development-Workflow)** — Complete workflow for creating and integrating content
 
-### Resources
-- **[Training Mission Abbreviations](Training-Missions)** — BMS training mission reference
-- **[Source Materials](Source-Materials)** — References to official documents
+### 📚 Reference Materials
+- **[Training Mission Abbreviations](Training-Missions)** — BMS 4.38.1 training mission codes
+- **[Source Materials](Source-Materials)** — Official references (Dash-34, training manuals, etc.)
+- **[Technical Glossary](Technical-Glossary)** — Key Falcon BMS terminology and HOTAS controls
 
----
-
-## 📊 Project Status
-
-| Aspect | Status |
-|--------|--------|
-| **Guide Version** | 0.3.1.0 (pre-publication) |
-| **VCS** | GitHub (main branch) |
-| **GitHub Pages** | Configured & Live |
-| **Wiki** | Active |
-| **Last Updated** | January 18, 2026 |
+### 🤝 Working with AI
+- **[AI Context Guide](AI-Context)** — How to brief the AI and communicate project needs
+- **[Prompt Templates](Prompt-Templates)** — Ready-to-use prompts for common tasks
 
 ---
 
-## 🎯 For New Contributors
+## 🚀 Quick Start
 
-1. **Start here:** [Development Workflow](Development-Workflow)
-2. **File rules:** [WIP File Naming Convention](WIP-File-Naming)
-3. **Versioning:** [Version System](Version-System)
-4. **Status:** [Project Tracking](Project-Tracking)
+### For New Contributors or AI Assistants:
+
+1. **Understand the project:**
+   - Read [Project Brief](Project-Brief) (5 min)
+   - Skim [Project Tracking](Project-Tracking) current status section (3 min)
+
+2. **Learn the standards:**
+   - Study [WIP File Naming Convention](WIP-File-Naming) (5 min)
+   - Review [Development Workflow](Development-Workflow) (10 min)
+
+3. **Get context:**
+   - Check [Technical Glossary](Technical-Glossary) for terminology
+   - Review [Source Materials](Source-Materials) for references
+
+4. **Start working:**
+   - Use templates from [Preamble Architecture](Preamble-Architecture)
+   - Follow naming rules and status lifecycle
+   - Use prompts from [Prompt Templates](Prompt-Templates) if working with AI
 
 ---
 
-## 🔗 External Links
+## 💡 Key Principles
 
-- **GitHub Repository:** [carlos-nader/tms-dms-cms-usage-guide](https://github.com/carlos-nader/tms-dms-cms-usage-guide)
-- **GitHub Pages:** [GitHub Pages Site](https://carlos-nader.github.io/tms-dms-cms-usage-guide/)
-- **Main Guide:** `guide.tex` (LaTeX source in repository root)
-- **WIP Docs:** WIP Folder in repository root
+- **Governance-first:** All rules documented and versioned
+- **Template-driven:** Consistent file structure via canonical templates
+- **Version-transparent:** Every change tracked and justified
+- **AI-friendly:** Clear context and standards for AI collaboration
+- **Quality-assured:** Technical validation before integration
+
 ---
 
-*Wiki maintained as project documentation hub. Updated January 2026.*
+## 📝 Wiki Pages
+
+This wiki contains:
+- **How-to guides** for contributors
+- **Reference documentation** for terminology and standards
+- **Architecture documentation** for technical decisions
+- **Process documentation** for workflows
+- **Status tracking** for project progress
+
+*Browse the pages in the sidebar or use Quick Navigation above.*
+
+---
+
+## 🔗 Quick Links
+
+| Link | Purpose |
+|------|---------|
+| **[GitHub Repository](https://github.com/carlos-nader/tms-dms-cms-usage-guide)** | Main source code and version control |
+| **[GitHub Releases](https://github.com/carlos-nader/tms-dms-cms-usage-guide/releases)** | Official releases |
+| **[GitHub Pages](https://carlos-nader.github.io/tms-dms-cms-usage-guide/)** | Project website |
+| **[guide.tex](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/guide.tex)** | Main guide source (LaTeX) |
+| **[WIP Folder](https://github.com/carlos-nader/tms-dms-cms-usage-guide/tree/main/wip)** | Work-in-progress files |
+| **[Integrated Files](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/INTEGRATED-FILES.md)** | Files Overview |
+
+---
+
+## ❓ Need Help?
+
+- **"How do I create a WIP file?"** → [WIP File Naming Convention](WIP-File-Naming)
+- **"What's the naming format?"** → [WIP File Naming Convention](WIP-File-Naming) (Section 1)
+- **"How do versions work?"** → [Version System](Version-System)
+- **"What's the current status?"** → [Project Tracking](Project-Tracking)
+- **"I'm working with AI, what do I need to know?"** → [AI Context Guide](AI-Context)
+
+---
+
+*Wiki maintained as project documentation hub. Last updated: January 19, 2026.*
