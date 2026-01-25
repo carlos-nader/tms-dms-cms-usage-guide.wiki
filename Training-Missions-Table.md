@@ -1,0 +1,1 @@
+**[See here](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/training-mission-abbrev-table-v1.0.md)**
