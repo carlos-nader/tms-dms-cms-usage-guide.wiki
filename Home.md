@@ -30,11 +30,11 @@ This wiki serves as the central hub for all project governance, development stan
 
 1. **Understand the project**
    
-2. **Learn the standards:**
+2. **Learn the standards**
    
-3. **Get context:**
+3. **Get context**
    
-4. **Start working:**
+4. **Start working**
    
 ---
 
