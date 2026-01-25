@@ -391,3 +391,9 @@ DEPLOYMENT
 ---
 
 *Last updated: January 19, 2026*
+
+![WIP Creation Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/WIP-creation-workflow.png)
+
+![WIP Life Cycle](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/WIP-life-cycle.png)
+
+![WIP Integration](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/WIP-integration-flow-chart.png)
