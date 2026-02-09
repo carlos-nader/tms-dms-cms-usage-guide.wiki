@@ -1,6 +1,6 @@
 # Wiki Navigation
 
-- [Home (Overview & Purpose)](link-to-home)
+- [Home (Overview & Purpose)](https://github.com/carlos-nader/tms-dms-cms-usage-guide/wiki)
 - [Governance & Standards](link-to-governance)
 - [WIP Workflow Diagrams](link-to-workflow-diagrams)
 - [How to Contribute](link-to-contribute)
