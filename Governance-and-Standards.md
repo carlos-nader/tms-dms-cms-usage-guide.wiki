@@ -19,9 +19,8 @@ This section provides direct access and concise explanations for all core govern
 
 ### WIP Filename Generator
 
-- Use the interactive WIP Filename Generator to create compliant WIP file names:
-  - [WIP-Snapshot-Generator (GitHub Pages link placeholder)](ADD-LINK-HERE)
-  - Source: [WIP-Snapshot-Generator-v3.1.html](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/WIP-Snapshot-Generator-v3.1.html)
+  - **[WIP Filename Generator (interactive tool)](https://carlos-nader.github.io/tms-dms-cms-usage-guide/WIP-Snapshot-Generator-v3.1.html)**
+  - Use this tool to generate compliant WIP file names according to the project’s naming convention.
 
 ## Versioning
 
