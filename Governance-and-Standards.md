@@ -17,6 +17,23 @@ This section provides direct access and concise explanations for all core govern
   - Explains the WIP file lifecycle: dev → review → final → approved → deprecated.
   - Includes visual workflow diagrams for file creation, review, and integration (see below).
 
+```mermaid
+flowchart LR
+    DEV --> REVIEW
+    REVIEW --> FINAL
+    FINAL --> APPROVED
+    DEV -.- DEPRECATED
+    REVIEW -.- DEPRECATED
+    FINAL -.- DEPRECATED
+    APPROVED -.- DEPRECATED
+
+    DEV[dev]
+    REVIEW[review]
+    FINAL[final]
+    APPROVED[approved]
+    DEPRECATED[deprecated]
+```
+
 ### WIP Filename Generator
 
   - **[WIP Filename Generator (interactive tool)](https://carlos-nader.github.io/tms-dms-cms-usage-guide/WIP-Snapshot-Generator-v3.1.html)**
@@ -27,6 +44,30 @@ This section provides direct access and concise explanations for all core govern
 - **[Version System (version-system.md)](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/version-system.md)**
   - Describes the version numbering scheme for both pre-publication (0.x.x.x) and post-publication (x.y.z) releases.
   - Provides decision tables for when and how to bump versions.
+
+```mermaid
+flowchart TD
+    MINOR --> PATCH
+    PATCH --> SUBPATCH
+    MINOR --> GUIDE
+    PATCH --> STRUCTURE
+    SUBPATCH --> REFINEMENT
+    GUIDE --> SNAPSHOT
+    STRUCTURE --> SNAPSHOT
+    REFINEMENT --> SNAPSHOT
+    SNAPSHOT --> ARCHIVE
+    SNAPSHOT --> TAG
+
+    MINOR[MINOR]
+    PATCH[PATCH]
+    SUBPATCH[SUBPATCH]
+    GUIDE[New chapter]
+    STRUCTURE[Structural change]
+    REFINEMENT[Refinement]
+    SNAPSHOT[Snapshot]
+    ARCHIVE[Archive]
+    TAG[Tag/Release]
+```
 
 ## Project Tracking
 
