@@ -9,6 +9,8 @@ This section provides guidance for effectively collaborating with AI assistants 
 - **[AI Context Guide (briefing.md)](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/briefing.md)**
   - See the “AI Agent Instructions” and “Common Tasks for AI Agents” sections for best practices.
 
+- **[AI Instructions (copilot-instructions.md)](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/.github/copilot-instructions.md)**
+
 ---
 
 ## Best Practices for Working with AI
