@@ -24,38 +24,56 @@ This section provides quick access to all official documentation, training mater
 
 ## Infrastructure Setup Charts
 
+This section presents recommended diagrams for local infrastructure setup and workflow for contributors. For detailed step-by-step instructions, refer to the [SETUP.md](../SETUP.md) file in the repository.
+
+Below are two visual guides to help understand the process and tool dependencies:
+
+---
+
+### 1. Setup Workflow Diagram
+
+This flowchart illustrates the main steps required to prepare your local environment for contributing to the Falcon BMS TMS/DMS/CMS Usage Guide.
+
+```mermaid
 flowchart TD
     A[Start: Prerequisites] --> B[Install Git]
-    B --> C[Install LaTeX (MiKTeX/TeX Live)]
-    C --> D[Set Up IDE (VS Code/TeXstudio)]
+    B --> C[Install LaTeX]
+    C --> D[Set Up IDE]
     D --> E[Clone Repository]
     E --> F[Build PDF Locally]
-    F --> G[Run Automation Scripts (optional)]
+    F --> G[Run Automation Scripts]
     G --> H[Ready to Contribute]
-    style G fill:#f9f,stroke:#333,stroke-width:2px
-    style H fill:#bbf,stroke:#333,stroke-width:2px
+```
 
+---
+
+### 2. Tool Dependency Diagram
+
+This diagram shows the relationship between the main tools used in the project and their roles in the workflow.
+
+```mermaid
 flowchart LR
-    subgraph Ferramentas
+    subgraph Tools
         Git
         Python
-        MiKTeX[MiKTeX/TeX Live]
-        VSCode[VS Code/TeXstudio]
+        LaTeX
+        IDE[VS Code/TeXstudio]
     end
-    subgraph Tarefas
-        Edicao[Edição LaTeX]
+    subgraph Tasks
+        Edit[Edit LaTeX]
         Build[Build PDF]
-        Automacao[Automação Scripts]
+        Automate[Automation Scripts]
         GitOps[Git Operations]
     end
     Git -->|Clone, Commit| GitOps
-    GitOps -->|Versionamento| Edicao
-    MiKTeX -->|Compilar| Build
-    VSCode -->|Editar| Edicao
-    Python -->|Rodar scripts| Automacao
-    Edicao -->|Salvar .tex| Build
-    Build -->|PDF pronto| Automacao
-    style Ferramentas fill:#e0e0ff,stroke:#333,stroke-width:2px
-    style Tarefas fill:#ffe0e0,stroke:#333,stroke-width:2px
+    GitOps -->|Versioning| Edit
+    LaTeX -->|Compile| Build
+    IDE -->|Edit| Edit
+    Python -->|Run scripts| Automate
+    Edit -->|Save .tex| Build
+    Build -->|PDF ready| Automate
+```
+
+---
 
 > _All technical claims and tables in the guide are cross-referenced to these official sources whenever possible._
