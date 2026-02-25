@@ -22,4 +22,40 @@ This section provides quick access to all official documentation, training mater
 
 ---
 
+## Infrastructure Setup Charts
+
+flowchart TD
+    A[Start: Prerequisites] --> B[Install Git]
+    B --> C[Install LaTeX (MiKTeX/TeX Live)]
+    C --> D[Set Up IDE (VS Code/TeXstudio)]
+    D --> E[Clone Repository]
+    E --> F[Build PDF Locally]
+    F --> G[Run Automation Scripts (optional)]
+    G --> H[Ready to Contribute]
+    style G fill:#f9f,stroke:#333,stroke-width:2px
+    style H fill:#bbf,stroke:#333,stroke-width:2px
+
+flowchart LR
+    subgraph Ferramentas
+        Git
+        Python
+        MiKTeX[MiKTeX/TeX Live]
+        VSCode[VS Code/TeXstudio]
+    end
+    subgraph Tarefas
+        Edicao[Edição LaTeX]
+        Build[Build PDF]
+        Automacao[Automação Scripts]
+        GitOps[Git Operations]
+    end
+    Git -->|Clone, Commit| GitOps
+    GitOps -->|Versionamento| Edicao
+    MiKTeX -->|Compilar| Build
+    VSCode -->|Editar| Edicao
+    Python -->|Rodar scripts| Automacao
+    Edicao -->|Salvar .tex| Build
+    Build -->|PDF pronto| Automacao
+    style Ferramentas fill:#e0e0ff,stroke:#333,stroke-width:2px
+    style Tarefas fill:#ffe0e0,stroke:#333,stroke-width:2px
+
 > _All technical claims and tables in the guide are cross-referenced to these official sources whenever possible._
