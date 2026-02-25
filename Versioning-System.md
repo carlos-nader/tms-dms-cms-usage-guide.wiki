@@ -1,8 +1,8 @@
 # Versioning System Diagram
 
-This page provides a visual guidance to the Versioning System for the final integrated file for the TMS/DMS/CMS Usage Guide project.
+This page provides a visual reference to the Version System governing `guide.tex` and its snapshots in the TMS/DMS/CMS Usage Guide project.
 
-The diagram helps contributors quickly understand the versioning convention adopted.
+The diagram helps contributors quickly understand which digit to increment and when — across both the pre-publication regime (0.x.x.x) and the post-publication regime (x.x.x).
 
 ---
 
@@ -12,4 +12,4 @@ The diagram helps contributors quickly understand the versioning convention adop
 
 ---
 
-> _Refer to this diagram whenever you are merging WIP files into the main file to ensure compliance with project standards._
+> _Refer to this diagram whenever you update the guide version after integrating content into `guide.tex`._
