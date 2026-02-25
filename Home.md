@@ -16,7 +16,7 @@ This wiki is the central reference hub for all contributors, documenting rules, 
 - [Versioning](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/version-system.md)
 - [Tracking & Roadmap](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/project-tracking.md)
 - [WIP and guide files history](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/INTEGRATED-FILES.md)
-- [Writing Style](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/misc/STYLE-GUIDE.md)
+- [Writing Style](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/misc/STYLE-GUIDE.md)
 
 ## How to Contribute
 
