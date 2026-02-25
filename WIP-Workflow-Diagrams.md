@@ -1,27 +1,15 @@
 # WIP Workflow Diagrams
 
-This page provides visual guides to the work-in-progress (WIP) file lifecycle and integration process for the Falcon BMS TMS/DMS/CMS Usage Guide project.
+This page provides a visual guidance to the work-in-progress (WIP) file lifecycle and integration process for the TMS/DMS/CMS Usage Guide project.
 
-These diagrams help contributors quickly understand the required steps for creating, reviewing, finalizing, and integrating WIP files according to project governance.
-
----
-
-## WIP File Creation Workflow
-
-![WIP File Creation Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-creation-workflow.svg)
+The diagram helps contributors quickly understand the required steps for creating, reviewing, finalizing, and integrating WIP files according to project governance.
 
 ---
 
-## WIP Integration Flow
+## WIP Files Workflow - based upon [wip-naming.md](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/wip-naming.md)
 
-![WIP Integration Flow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-integration-flow.svg)
-
----
-
-## WIP File Life Cycle
-
-![WIP File Life Cycle](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-life-cycle.svg)
+![WIP Files Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-naming-diagram.svg)
 
 ---
 
-> _Refer to these diagrams whenever you are working with WIP files to ensure compliance with project standards._
+> _Refer to this diagram whenever you are working with WIP files to ensure compliance with project standards._
