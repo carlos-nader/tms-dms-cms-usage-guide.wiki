@@ -25,6 +25,7 @@ This wiki is the central reference hub for all contributors, documenting rules, 
 ## Technical References
 
 - [Official Sources](https://github.com/carlos-nader/tms-dms-cms-usage-guide/tree/main/misc/fontes)
+- [Local Infrastructure Setup Recommendation](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/SETUP.md)
 
 ## AI Collaboration
 
