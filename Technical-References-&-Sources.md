@@ -36,13 +36,36 @@ This flowchart illustrates the main steps required to prepare your local environ
 
 ```mermaid
 flowchart TD
-    A[Start: Prerequisites] --> B[Install Git]
-    B --> C[Install LaTeX]
-    C --> D[Set Up IDE]
-    D --> E[Clone Repository]
-    E --> F[Build PDF Locally]
-    F --> G[Run Automation Scripts]
-    G --> H[Ready to Contribute]
+    A[Start] --> OS
+    OS --> Win[Windows]
+    OS --> Mac[macOS]
+    OS --> Linux[Linux]
+    Win --> Git
+    Mac --> Git
+    Linux --> Git
+    Git --> Latex
+    Latex --> IDE
+    IDE --> VSCode
+    IDE --> TeXstudio
+    VSCode --> Repo
+    TeXstudio --> Repo
+    Repo --> Build
+    Build --> PythonCheck
+    PythonCheck -- Yes --> Scripts
+    PythonCheck -- No --> Ready
+    Scripts --> Ready
+
+    %% Node labels
+    Git[Install Git]
+    Latex[Install LaTeX]
+    IDE[Choose IDE]
+    VSCode[VS Code]
+    TeXstudio[TeXstudio]
+    Repo[Clone Repo]
+    Build[Build PDF]
+    PythonCheck{Python?}
+    Scripts[Run Scripts]
+    Ready[Ready to Contribute]
 ```
 
 ---
