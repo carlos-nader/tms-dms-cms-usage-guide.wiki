@@ -23,4 +23,4 @@ This section provides guidance for effectively collaborating with AI assistants 
 
 ---
 
-> _AI assistants are powerful tools for drafting, reviewing, and automating tasks, but all content must be reviewed and approved by a human before integration._
+> _AI assistants are powerful tools for drafting, reviewing, and automating tasks, but all content must be reviewed, edited and approved by a human before integration._
