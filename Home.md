@@ -11,10 +11,10 @@ This wiki is the central reference hub for all contributors, documenting rules, 
 
 ## Governance Documentation
 
-- [Project Briefing](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/briefing-v0.2.0.1.md)
-- [Naming & Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/wip-naming-v1.4.md)
-- [Versioning](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/version-system-v4.2.1.md)
-- [Tracking & Roadmap](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/project-tracking-v5.0.0.md)
+- [Project Briefing](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/briefing.md)
+- [Naming & Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/wip-naming.md)
+- [Versioning](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/version-system.md)
+- [Tracking & Roadmap](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/docs/project-tracking.md)
 - [WIP and guide files history](https://github.com/carlos-nader/tms-dms-cms-usage-guide/blob/main/INTEGRATED-FILES.md)
 
 ## How to Contribute
