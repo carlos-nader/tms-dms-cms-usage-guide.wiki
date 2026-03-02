@@ -10,6 +10,8 @@ The diagram helps contributors quickly understand which digit to increment and w
 
 ![Version System](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/version-system-diagram.svg)
 
+![Alpha Version System](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-alpha-supplement.svg)
+
 ---
 
 > _Refer to this diagram whenever you update the guide version after integrating content into `guide.tex`._
