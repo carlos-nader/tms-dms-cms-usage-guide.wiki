@@ -1,0 +1,2 @@
+A visual dependency map of active GitHub issues (milestones + blocking relationships) used for planning and status tracking.  
+![Issue Dependency Map (SVG)](https://carlos-nader.github.io/tms-dms-cms-usage-guide/issue-dependency-map.svg)
