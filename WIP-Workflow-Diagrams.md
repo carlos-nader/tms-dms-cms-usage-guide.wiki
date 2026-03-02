@@ -10,6 +10,8 @@ The diagram helps contributors quickly understand the required steps for creatin
 
 ![WIP Files Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-naming-diagram.svg)
 
+![ALPHA WIP Files Workflow](https://github.com/carlos-nader/tms-dms-cms-usage-guide/raw/main/docs/wip-alpha-supplement.svg)
+
 ---
 
 > _Refer to this diagram whenever you are working with WIP files to ensure compliance with project standards._
